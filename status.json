@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-29T21:36:58.280403+00:00",
+  "last_updated": "2026-12-01T04:30:58.636246+00:00",
   "total_shows": 6,
   "total_episodes": 119,
-  "total_online": 116,
-  "total_offline": 3,
+  "total_online": 119,
+  "total_offline": 0,
   "total_chapters": 119,
-  "online_chapters": 116,
-  "offline_chapters": 3,
+  "online_chapters": 119,
+  "offline_chapters": 0,
   "shows": [
     {
       "name": "American Government 3e",
@@ -585,8 +585,8 @@
     {
       "name": "US History",
       "total": 32,
-      "online": 29,
-      "offline": 3,
+      "online": 32,
+      "offline": 0,
       "episodes": [
         {
           "id": "57CS8zEcpKrSR9obXUF4ME",
@@ -794,9 +794,9 @@
           "title": "Chapter 21: Gilded Age Politics, 1870-1900",
           "url": "https://open.spotify.com/episode/4ORSPhjoNAyYW55KVXpJTd",
           "external_url": "https://open.spotify.com/episode/4ORSPhjoNAyYW55KVXpJTd",
-          "online": false,
-          "is_playable": false,
-          "reason": "HTTP Error 504"
+          "online": true,
+          "is_playable": true,
+          "reason": "Online"
         },
         {
           "id": "07UhGbKPuwDolPpyzoz6U2",
@@ -804,9 +804,9 @@
           "title": "Chapter 22: Age of Empire: American Foreign Policy, 1890-1914",
           "url": "https://open.spotify.com/episode/07UhGbKPuwDolPpyzoz6U2",
           "external_url": "https://open.spotify.com/episode/07UhGbKPuwDolPpyzoz6U2",
-          "online": false,
-          "is_playable": false,
-          "reason": "HTTP Error 504"
+          "online": true,
+          "is_playable": true,
+          "reason": "Online"
         },
         {
           "id": "4yFibfdrM3MO3x9rmPhnBy",
@@ -824,9 +824,9 @@
           "title": "Chapter 24: America and the Great War, 1914-1919",
           "url": "https://open.spotify.com/episode/6MXjf55LPlOQHDKd90t8H7",
           "external_url": "https://open.spotify.com/episode/6MXjf55LPlOQHDKd90t8H7",
-          "online": false,
-          "is_playable": false,
-          "reason": "HTTP Error 504"
+          "online": true,
+          "is_playable": true,
+          "reason": "Online"
         },
         {
           "id": "5h9PozuYqYuBSpSJUDvfs8",
