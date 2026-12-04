@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-03T16:21:16.516026+00:00",
+  "last_updated": "2026-12-04T21:52:14.552847+00:00",
   "total_shows": 6,
   "total_episodes": 119,
-  "total_online": 117,
-  "total_offline": 2,
+  "total_online": 119,
+  "total_offline": 0,
   "total_chapters": 119,
-  "online_chapters": 117,
-  "offline_chapters": 2,
+  "online_chapters": 119,
+  "offline_chapters": 0,
   "shows": [
     {
       "name": "American Government 3e",
       "total": 17,
-      "online": 16,
-      "offline": 1,
+      "online": 17,
+      "offline": 0,
       "episodes": [
         {
           "id": "3Nbuw8ZeBoS8Dq8lGvbj4p",
@@ -100,9 +100,9 @@
           "title": "Chapter 9: Political Parties",
           "url": "https://open.spotify.com/episode/02ShiQenjI96P5ONjw4QmJ",
           "external_url": "https://open.spotify.com/episode/02ShiQenjI96P5ONjw4QmJ",
-          "online": false,
-          "is_playable": false,
-          "reason": "HTTP Error 504"
+          "online": true,
+          "is_playable": true,
+          "reason": "Online"
         },
         {
           "id": "21cb1xivm1aYmB8Jd3gdPA",
@@ -189,8 +189,8 @@
     {
       "name": "American Government 4e",
       "total": 17,
-      "online": 16,
-      "offline": 1,
+      "online": 17,
+      "offline": 0,
       "episodes": [
         {
           "id": "7gXcSWYXDDiJF5I7EuC2Py",
@@ -228,9 +228,9 @@
           "title": "Chapter 4: Civil Liberties",
           "url": "https://open.spotify.com/episode/4R13IafU9E4nkXOeqQuDAK",
           "external_url": "https://open.spotify.com/episode/4R13IafU9E4nkXOeqQuDAK",
-          "online": false,
-          "is_playable": false,
-          "reason": "HTTP Error 504"
+          "online": true,
+          "is_playable": true,
+          "reason": "Online"
         },
         {
           "id": "0SFIWtFuE7ZOQMkCIH8p56",
