@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-18T18:41:15.000544+00:00",
+  "last_updated": "2026-12-19T18:09:55.856997+00:00",
   "total_shows": 6,
   "total_episodes": 119,
-  "total_online": 119,
-  "total_offline": 0,
+  "total_online": 117,
+  "total_offline": 2,
   "total_chapters": 119,
-  "online_chapters": 119,
-  "offline_chapters": 0,
+  "online_chapters": 117,
+  "offline_chapters": 2,
   "shows": [
     {
       "name": "American Government 3e",
@@ -585,8 +585,8 @@
     {
       "name": "US History",
       "total": 32,
-      "online": 32,
-      "offline": 0,
+      "online": 31,
+      "offline": 1,
       "episodes": [
         {
           "id": "57CS8zEcpKrSR9obXUF4ME",
@@ -834,9 +834,9 @@
           "title": "Chapter 25: Jazz Age and the Roaring Twenties, 1920-1929",
           "url": "https://open.spotify.com/episode/5h9PozuYqYuBSpSJUDvfs8",
           "external_url": "https://open.spotify.com/episode/5h9PozuYqYuBSpSJUDvfs8",
-          "online": true,
-          "is_playable": true,
-          "reason": "Online"
+          "online": false,
+          "is_playable": false,
+          "reason": "HTTP Error 504"
         },
         {
           "id": "3iSpGu2vsEtqikK7Z6GxtW",
@@ -913,8 +913,8 @@
     {
       "name": "World History, Vol. 1",
       "total": 15,
-      "online": 15,
-      "offline": 0,
+      "online": 14,
+      "offline": 1,
       "episodes": [
         {
           "id": "5CNYVS5FEXbbsm2QLtzBbR",
@@ -942,9 +942,9 @@
           "title": "Chapter 3: Early Civilizations and Urban Societies",
           "url": "https://open.spotify.com/episode/6LcYfw8npZmFKIzZ7N38y4",
           "external_url": "https://open.spotify.com/episode/6LcYfw8npZmFKIzZ7N38y4",
-          "online": true,
-          "is_playable": true,
-          "reason": "Online"
+          "online": false,
+          "is_playable": false,
+          "reason": "HTTP Error 504"
         },
         {
           "id": "17oMGZVsA4ycMtJoqbfJno",
