@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-23T19:49:37.128907+00:00",
+  "last_updated": "2026-12-24T19:50:51.577498+00:00",
   "total_shows": 6,
   "total_episodes": 119,
-  "total_online": 119,
-  "total_offline": 0,
+  "total_online": 118,
+  "total_offline": 1,
   "total_chapters": 119,
-  "online_chapters": 119,
-  "offline_chapters": 0,
+  "online_chapters": 118,
+  "offline_chapters": 1,
   "shows": [
     {
       "name": "American Government 3e",
@@ -189,8 +189,8 @@
     {
       "name": "American Government 4e",
       "total": 17,
-      "online": 17,
-      "offline": 0,
+      "online": 16,
+      "offline": 1,
       "episodes": [
         {
           "id": "7gXcSWYXDDiJF5I7EuC2Py",
@@ -198,9 +198,9 @@
           "title": "Chapter 1: American Government and Civic Engagement",
           "url": "https://open.spotify.com/episode/7gXcSWYXDDiJF5I7EuC2Py",
           "external_url": "https://open.spotify.com/episode/7gXcSWYXDDiJF5I7EuC2Py",
-          "online": true,
-          "is_playable": true,
-          "reason": "Online"
+          "online": false,
+          "is_playable": false,
+          "reason": "HTTP Error 504"
         },
         {
           "id": "0f6ganMrGPa5E8urOAEPM0",
